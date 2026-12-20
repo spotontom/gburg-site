@@ -1,0 +1,32 @@
+.actions {
+  padding: 1rem;
+  border-radius: 16px;
+  background: #fcf5ea;
+  box-shadow: 0 4px 16px #291d151f;
+}
+
+.compose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  width: 100%;
+  min-height: 50px;
+  padding: 0.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: #205942;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.compose:hover { background: #164632; }
+.compose:active { background: #103728; }
+
+.actions :focus-visible {
+  outline: 3px solid #814722;
+  outline-offset: 3px;
+}

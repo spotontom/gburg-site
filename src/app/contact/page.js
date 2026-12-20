@@ -1,13 +1,25 @@
 'use client';
 
+import styles from './contact.module.css';
+
+const email = "msshemofamily@gmail.com";
+
+function composeEmail(event) {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const body = [data.get("message"), "", data.get("name"), data.get("email")].join("\r\n");
+  window.location.href = `mailto:${email}?subject=Bearadise%20cabin%20inquiry&body=${encodeURIComponent(body)}`;
+}
+
 export default function ContactPage() {
   return (
-    <main>
+    <section>
       <h1>Contact Us</h1>
       <p>We’d love to help you plan your perfect Smoky Mountain escape.</p>
 
       <form
-        action="mailto:your.email@example.com"
+        action={`mailto:${email}`}
+        onSubmit={composeEmail}
         method="POST"
         encType="text/plain"
         style={{ maxWidth: '600px' }}
@@ -27,9 +39,17 @@ export default function ContactPage() {
           <textarea id="message" name="message" rows="5" required style={textareaStyle} />
         </div>
 
-        <button type="submit" style={buttonStyle}>Send Message</button>
+        <div className={styles.actions}>
+          <button type="submit" className={styles.compose}>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            Send Message
+          </button>
+        </div>
       </form>
-    </main>
+    </section>
   );
 }
 
@@ -53,19 +73,4 @@ const inputStyle = {
 const textareaStyle = {
   ...inputStyle,
   resize: 'vertical',
-};
-
-const buttonStyle = {
-  backgroundColor: '#4b382f',
-  color: '#fff',
-  border: 'none',
-  padding: '0.75rem 1.5rem',
-  fontSize: '1rem',
-  borderRadius: '6px',
-  cursor: 'pointer',
-  transition: 'background-color 0.2s',
-};
-
-buttonStyle[':hover'] = {
-  backgroundColor: '#3a2e2a',
 };

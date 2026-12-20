@@ -1,0 +1,1 @@
+export const cabinAirbnb = "https://www.airbnb.com/rooms/1014022255504809661?unique_share_id=f00bab02-9b4a-4e99-bd28-37d34333c0f6&viralityEntryPoint=1&s=76&source_impression_id=p3_1797725579_P3-M2cmYd61FZnBi";

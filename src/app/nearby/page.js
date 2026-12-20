@@ -2,7 +2,7 @@ import styles from "./nearby.module.css";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Nearby & Fun | Boujee Lodge",
+  title: "Nearby & Fun | Bearadise in the Smokies",
   description: "Handpicked hikes, eats, and attractions close to the lodge.",
 };
 

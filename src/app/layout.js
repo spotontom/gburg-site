@@ -1,10 +1,11 @@
+import { cabinAirbnb } from "./property";
 import Link from "next/link";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 
 export const metadata = {
-  title: "SOTC Property Site",
-  description: "Explore and book beautiful vacation rentals",
+  title: "Bearadise in the Smokies | Gatlinburg Cabin",
+  description: "Explore Bearadise in the Smokies, a three-bedroom Gatlinburg cabin with mountain views, a hot tub and a game lounge.",
 };
 
 export const viewport = {
@@ -52,7 +53,7 @@ export default function RootLayout({ children }) {
               <ul>
                 <li>
                   <a
-                    href="https://www.airbnb.com/rooms/1014022255504809661?viralityEntryPoint=1&unique_share_id=9B74436D-3966-45BC-8308-8ECE65B430B3&slcid=66ef925457fc4c8a87052e3a68c4ca77&s=76&adults=1&slug=nDU1EBFS&source_impression_id=p3_1754667086_P3NXKX25Fq0sRIGT"
+                    href={cabinAirbnb}
                     target="_blank"
                     rel="noopener"
                   >

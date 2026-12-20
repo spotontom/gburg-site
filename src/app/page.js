@@ -20,10 +20,10 @@ export default function HomePage() {
           Bearadise in the Smokies
         </h1>
           <p className="home-hero-subtitle">
-            New 3-story modern cabin • Sleeps 12 • Stunning Smoky Mountain views
+            Three-story cabin • Sleeps 12 • Smoky Mountain views
           </p>
           <div className="home-cta">
-            <a className="home-btn ghost" href="/book">Book Now</a>
+            <a className="home-btn primary" href="/book">Book Now</a>
           </div>
         </div>
       </section>
@@ -103,7 +103,12 @@ export default function HomePage() {
         </div>
         <div className="home-amenity-groups">
           <div className="home-amenity-col">
-            <h3>Entertainment</h3>
+            <h3>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M8 6h8c3 0 4 3 5 8s-2 6-4 4l-2-2H9l-2 2c-2 2-5 1-4-4s2-8 5-8Z M6 11h4 M8 9v4 M15 12h.2 M17 10h.2" />
+              </svg>
+              Entertainment
+            </h3>
             <ul>
               <li>Polycade arcade system</li>
               <li>Air hockey + ping pong combo table</li>
@@ -112,7 +117,12 @@ export default function HomePage() {
             </ul>
           </div>
           <div className="home-amenity-col">
-            <h3>Relax & Outdoors</h3>
+            <h3>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M2 19 10 5l8 14H2Z M14 12l3-5 5 12h-4 M7 10l3 2 3-2" />
+              </svg>
+              Relax & Outdoors
+            </h3>
             <ul>
               <li>Private covered hot tub</li>
               <li>Outdoor dining & seating</li>
@@ -121,7 +131,12 @@ export default function HomePage() {
             </ul>
           </div>
           <div className="home-amenity-col">
-            <h3>Home Comforts</h3>
+            <h3>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M2 11 12 3l10 8 M5 9v12h14V9 M10 21v-7h4v7" />
+              </svg>
+              Home Comforts
+            </h3>
             <ul>
               <li>Full kitchen w/ coffee station</li>
               <li>Washer & dryer</li>
@@ -134,13 +149,28 @@ export default function HomePage() {
 
       {/* Slideshow */}
       <GalleryCarousel
-      title="Amenities Photo Gallery"
+      title="Cabin Gallery"
       images={[
+          {
+            type: "video",
+            src: "/videos/cabin-tour.mp4",
+            poster: "/videos/cabin-tour.jpg",
+            caption: "Cabin video tour",
+          },
           { src: "/imgs/DSC_8426.jpg", alt: "Cabin exterior", caption: "Main View of Cabin" },
           { src: "/imgs/livingroom.jpg", alt: "Living room", caption: "Spacious living room + views" },
           { src: "/imgs/hottubbalc1.jpg", alt: "Hot tub", caption: "Covered hot tub with mountain views" },
           { src: "/imgs/gameroom/1-web-or-mls-DSC_4190.jpg", alt: "Game lounge", caption: "Arcade + game table" },
           { src: "/imgs/DSC_8378.jpg", alt: "Kids kave", caption: "Secret kids kave hangout" },
+          { src: "/imgs/kitchen.jpg", caption: "Kitchen" },
+          { src: "/imgs/2ndloft.jpg", caption: "Upstairs loft" },
+          { src: "/imgs/mastersuite.jpg", caption: "Primary suite" },
+          { src: "/imgs/mainfloorsuite.jpg", caption: "Main floor king suite" },
+          { src: "/imgs/13-web-or-mls-DSC_4223.jpg", caption: "Basement king bedroom" },
+          { src: "/imgs/masterbath.jpg", caption: "Primary bathroom" },
+          { src: "/imgs/mainfloorbathroom.jpg", caption: "Main floor bathroom" },
+          { src: "/imgs/DSC_8429.jpg", caption: "Front porch" },
+          { src: "/imgs/balc2.jpg", caption: "Balcony" },
         ]}
       /> 
 
